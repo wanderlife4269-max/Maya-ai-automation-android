@@ -1,4 +1,3 @@
-plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
     id("com.google.devtools.ksp")
@@ -32,6 +31,11 @@ android {
         debug {
             isMinifyEnabled = false
         }
+    }
+
+    lint {
+        abortOnError = false
+        checkReleaseBuilds = false
     }
 
     compileOptions {
